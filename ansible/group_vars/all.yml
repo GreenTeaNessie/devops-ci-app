@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/greenteanessie/devops-ci-app"
+app_tag: "39d0060a0674f5d45c592c827ab682549f173fd7"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
